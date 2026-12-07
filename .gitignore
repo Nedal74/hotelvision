@@ -1,0 +1,24 @@
+node_modules/
+.next/
+.vercel/
+.env*
+!.env.example
+*.tsbuildinfo
+supabase/.temp/
+*.log
+
+# Local credentials and private keys
+.npmrc
+.netrc
+.git-credentials
+credentials.json
+credentials.local.json
+client_secret*.json
+service-account*.json
+secrets/
+.secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
