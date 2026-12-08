@@ -2,13 +2,13 @@ import { Brand } from "@/components/Brand";
 import { changeBooking, editRoom, editSettings, logout } from "./actions";
 import { requireAdmin } from "@/lib/admin";
 import { one, settingColumns } from "@/lib/data";
-import { type Hotel, bookingLabels, paymentLabels, whatsappLink } from "@/lib/brand";
+import { hotel, type Hotel, bookingLabels, paymentLabels, whatsappLink } from "@/lib/brand";
 import { displayDate, sar } from "@/lib/dates";
 import { paymentConfig } from "@/lib/payments/config";
 import type { Search } from "@/components/BookingResult";
 
 export const dynamic="force-dynamic";
-export const metadata={title:"إدارة فندق رؤية",robots:{index:false,follow:false}};
+export const metadata={title:"إدارة أجنحة الرؤية للوحدات السكنية",robots:{index:false,follow:false}};
 const bookingColumns="id,reference,guest_name,guest_email,guest_phone,check_in,check_out,nights,total_amount,nightly_price_snapshot,subtotal,tax_amount,booking_status,payment_status,hold_expires_at,created_at,rooms(name_ar)";
 const statusKeys=Object.keys(bookingLabels);
 const labels:Record<string,string>={
@@ -38,6 +38,7 @@ export default async function AdminPage({searchParams}:{searchParams:Search}) {
  const summaries=["إجمالي الحجوزات","الحجوزات المعلقة","الحجوزات المؤكدة","عمليات الدفع الموثقة"];
  const configuration=await db.from("settings").select(settingColumns+",hold_minutes,online_payment_enabled").eq("id",1).single();
  const settings=configuration.data as unknown as (Hotel&{hold_minutes:number;online_payment_enabled:boolean})|null;
+ if(settings?.hotel_name==="فندق رؤية") settings.hotel_name=hotel.hotel_name;
  const cfg=paymentConfig(settings?.online_payment_enabled);
  return <main className="admin-wrap"><div className="shell">
   <div className="admin-head"><Brand name={settings?.hotel_name}/><h1>إدارة الفندق</h1>
