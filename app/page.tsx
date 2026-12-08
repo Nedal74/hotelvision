@@ -22,8 +22,8 @@ export default async function Home() {
  const about=<section className="section about-section" aria-labelledby="about-title">
    <div className="shell about-grid">
      <div className="about-content"><p className="eyebrow"><span/>عن الفندق</p>
-       <h2 id="about-title">أهلًا بك في<br/>فندق رؤية</h2>
-       <p>يقدم فندق رؤية تجربة إقامة مريحة في حي النهضة بالرياض، من خلال شقق مخدومة بتصاميم عصرية وأثاث حديث وخدمات تلبي احتياجات النزلاء، مع موقع يسهّل الوصول إلى مختلف الخدمات.</p>
+       <h2 id="about-title">أهلًا بك في<br/>أجنحة الرؤية للوحدات السكنية</h2>
+       <p>تقدم أجنحة الرؤية للوحدات السكنية تجربة إقامة مريحة في حي النهضة بالرياض، من خلال شقق مخدومة بتصاميم عصرية وأثاث حديث وخدمات تلبي احتياجات النزلاء، مع موقع يسهّل الوصول إلى مختلف الخدمات.</p>
        <a href="#rooms" className="text-link">تعرّف على خيارات الإقامة</a>
      </div>
      <figure className="about-photo"><Image src={photos.reception.src} alt={photos.reception.alt} fill sizes="(max-width: 800px) 92vw, 50vw" style={{objectPosition:photos.reception.position}}/><figcaption><MapPin size={17}/>حي النهضة، الرياض</figcaption></figure>
