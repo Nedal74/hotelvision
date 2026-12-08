@@ -1,8 +1,8 @@
 export const description = "شقق مخدومة في حي النهضة بالرياض، توفر إقامة مريحة بتصاميم عصرية وأثاث حديث، وخدمات الاستقبال والضيافة والإنترنت والتنظيف الدوري، مع سهولة الوصول إلى مختلف الخدمات.";
-export const seoTitle = "فندق رؤية | شقق مخدومة في حي النهضة بالرياض";
-export const seoDescription = "احجز إقامتك في فندق رؤية للشقق المخدومة بحي النهضة بالرياض، واستمتع بإقامة مريحة وخدمات متكاملة وأسعار واضحة وحجز مباشر.";
+export const seoTitle = "أجنحة الرؤية للوحدات السكنية | شقق مخدومة في حي النهضة بالرياض";
+export const seoDescription = "احجز إقامتك في أجنحة الرؤية للوحدات السكنية بحي النهضة بالرياض، واستمتع بإقامة مريحة وخدمات متكاملة وأسعار واضحة وحجز مباشر.";
 export const hotel = {
-  hotel_name: "فندق رؤية",
+  hotel_name: "أجنحة الرؤية للوحدات السكنية",
   phone: "+966537956838",
   whatsapp: "966537956838",
   address: "شارع الخبر، حي النهضة، الرياض 13222، المملكة العربية السعودية",
@@ -16,11 +16,11 @@ export const navigation = [
   ["الرئيسية", "home"], ["الغرف", "rooms"], ["خدماتنا", "services"], ["معرض الصور", "gallery"], ["الموقع", "location"]
 ];
 export const photos = {
-  lobby: { src: "/images/hotel/lobby.webp", alt: "ردهة فندق رؤية ومنطقة الجلوس", label: "ردهة الفندق", position: "center 66%", height: 960 },
-  living: { src: "/images/hotel/living.webp", alt: "صالة جلوس بأثاث عصري في فندق رؤية", label: "صالة الجلوس", position: "center 66%", height: 988 },
-  reception: { src: "/images/hotel/reception.webp", alt: "مدخل فندق رؤية ومنطقة الاستقبال", label: "منطقة الاستقبال", position: "center 64%", height: 960 },
-  bedroom: { src: "/images/hotel/bedroom.webp", alt: "سرير مزدوج في إحدى غرف فندق رؤية", label: "غرفة نوم", position: "center 70%", height: 1104 },
-  bathroom: { src: "/images/hotel/bathroom.webp", alt: "حمام في فندق رؤية", label: "الحمام", position: "center 71%", height: 960 },
+  lobby: { src: "/images/hotel/lobby.webp", alt: "ردهة أجنحة الرؤية للوحدات السكنية ومنطقة الجلوس", label: "ردهة الفندق", position: "center 66%", height: 960 },
+  living: { src: "/images/hotel/living.webp", alt: "صالة جلوس بأثاث عصري في أجنحة الرؤية للوحدات السكنية", label: "صالة الجلوس", position: "center 66%", height: 988 },
+  reception: { src: "/images/hotel/reception.webp", alt: "مدخل أجنحة الرؤية للوحدات السكنية ومنطقة الاستقبال", label: "منطقة الاستقبال", position: "center 64%", height: 960 },
+  bedroom: { src: "/images/hotel/bedroom.webp", alt: "سرير مزدوج في إحدى غرف أجنحة الرؤية للوحدات السكنية", label: "غرفة نوم", position: "center 70%", height: 1104 },
+  bathroom: { src: "/images/hotel/bathroom.webp", alt: "حمام في أجنحة الرؤية للوحدات السكنية", label: "الحمام", position: "center 71%", height: 960 },
 };
 export const gallery = Object.values(photos);
 export const heroPhotos = [photos.lobby, photos.living, photos.reception];
