@@ -1,7 +1,7 @@
 import { Brand } from "@/components/Brand";
 import { login } from "../actions";
 import type { Search } from "@/components/BookingResult";
-export const metadata={title:"دخول الإدارة | فندق رؤية",robots:{index:false,follow:false}};
+export const metadata={title:"دخول الإدارة | أجنحة الرؤية للوحدات السكنية",robots:{index:false,follow:false}};
 export default async function AdminLogin({searchParams}:{searchParams:Search}) {
  const {error}=await searchParams;
  return <main className="admin-wrap"><div className="shell admin-login">
