@@ -25,7 +25,7 @@ export async function publicData(): Promise<{settings:Hotel;rooms:Room[];ready:b
     ...room, availability: inventory_count === 0 ? "غير متاح حاليًا" :
       online ? inventory_count===null ? "التوفر قيد الإعداد" : "تحقق من التوفر" : "متاح لطلب الحجز"
   }));
-  return {settings,rooms,ready:true};
+  return {settings:{...settings,hotel_name:settings.hotel_name === "فندق رؤية" ? hotel.hotel_name : settings.hotel_name},rooms,ready:true};
 }
 async function previewRooms(): Promise<Room[]> {
   const seed = await readFile(join(process.cwd(),"supabase","seed.sql"),"utf8");
