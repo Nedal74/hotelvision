@@ -29,7 +29,7 @@ export function Hero({whatsapp}:{whatsapp:string}) {
     if (motion) swiper.current?.autoplay.start();
     else swiper.current?.autoplay.stop();
   },[motion]);
-  return <section className="hero" id="home" aria-label="فندق رؤية">
+  return <section className="hero" id="home" aria-label="أجنحة الرؤية للوحدات السكنية">
     <Swiper className="hero-swiper" modules={[EffectFade,Autoplay,A11y]} onSwiper={s=>{swiper.current=s;if(!motion)s.autoplay.stop();}}
       onSlideChange={s=>setActive(s.realIndex)} loop effect="fade" fadeEffect={{crossFade:true}} autoplay={{delay:5000,disableOnInteraction:true,pauseOnMouseEnter:true}} speed={motion?700:0}>
       {heroPhotos.map((p,i)=><SwiperSlide key={p.src}><Image fill src={p.src} alt={p.alt} sizes="100vw" preload={i===0}
@@ -37,7 +37,7 @@ export function Hero({whatsapp}:{whatsapp:string}) {
     </Swiper>
     <div className="hero-shade"/>
     <div className="shell hero-content">
-      <p className="eyebrow"><span/>فندق رؤية للشقق المخدومة</p>
+      <p className="eyebrow"><span/>أجنحة الرؤية للوحدات السكنية</p>
       <h1>إقامة مريحة<br/>في قلب الرياض</h1>
       <p className="hero-description">استمتع بإقامة تجمع بين الراحة والخصوصية والخدمات المتكاملة في حي النهضة بالرياض.</p>
       <div className="hero-actions">
@@ -69,7 +69,7 @@ export function Gallery() {
   const move=(step:number)=>setSelected(current=>(current+step+gallery.length)%gallery.length);
   return <section className="section gallery-section" id="gallery">
     <div className="shell">
-      <div className="section-top"><div><p className="eyebrow"><span/>معرض الصور</p><h2>جولة داخل فندق رؤية</h2></div>
+      <div className="section-top"><div><p className="eyebrow"><span/>معرض الصور</p><h2>جولة داخل أجنحة الرؤية للوحدات السكنية</h2></div>
         <div className="slide-arrows dark">
           <button type="button" className="icon-button" aria-label="الصورة السابقة" onClick={()=>{swiper.current?.autoplay.stop();swiper.current?.slidePrev();}}><ChevronRight/></button>
           <button type="button" className="icon-button" aria-label="الصورة التالية" onClick={()=>{swiper.current?.autoplay.stop();swiper.current?.slideNext();}}><ChevronLeft/></button>
