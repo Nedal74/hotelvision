@@ -1,4 +1,4 @@
-# Roya Hotel | فندق رؤية
+# Roya Hotel | أجنحة الرؤية للوحدات السكنية
 
 Arabic RTL hotel landing page, a database-backed reservation flow, and a single admin dashboard. The initial deployment accepts reservation requests and keeps them pending until the hotel confirms them. Guests need no account.
 
