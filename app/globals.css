@@ -197,3 +197,7 @@ td small{display:block;color:var(--muted);font-size:.86rem}
  .admin-filter{grid-template-columns:1fr 1fr}.admin-filter .button{grid-column:1/-1}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:0s!important;animation-duration:0s!important}}
+
+/* Allow the full property name to wrap without overflowing the header. */
+.brand{white-space:normal;min-width:0}.brand-mark{flex-shrink:0}.brand-type{min-width:0;max-width:14rem}.brand strong{font-size:1.15rem;line-height:1.3}.site-header .brand strong{font-size:clamp(.86rem,1.4vw,1.15rem)}
+@media(max-width:800px){.site-header .brand-type{max-width:10rem}.header-inner{gap:10px}.header-actions{gap:10px}.site-header .brand strong{font-size:.92rem}}
